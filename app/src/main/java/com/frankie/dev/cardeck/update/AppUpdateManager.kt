@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+
 package com.frankie.dev.cardeck.update
 
 import android.content.Context
